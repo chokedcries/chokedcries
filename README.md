@@ -35,7 +35,7 @@
 
 
 
-<p align="center">$\color{#d0bce3}{I}$ $\color{#d0bce3}{don't}$ $\color{#d0bce3}{talk}$ $\color{#d0bce3}{much}$ </p>
+<p align="center">$\color{#403a2a}{I}$ $\color{#403a2a}{don't}$ $\color{#403a2a}{talk}$ $\color{#403a2a}{much}$ </p>
 
 <p align="center">
   <a href="https://puppzz.lurk.me" style="color:#b5a781; text-decoration:inherit;">
