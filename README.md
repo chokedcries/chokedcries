@@ -3,12 +3,12 @@
 
 
 <p align="center">
-<img width="736" height="223" alt="Untitled87_20260804113534" src="https://github.com/user-attachments/assets/9fd78880-bdd9-46e9-8b2c-359da9b2306d" />
+<img width="1280" height="323" alt="1000063224" src="https://github.com/user-attachments/assets/61959a86-6f7c-4a5c-baf5-fa9e5f50cf29" />
 </p>
 
-<p align="center">$\color{#f5e9c4}{finest}$‎ ‎ $\color{#d0bce3}{masterpiece}$ </p>
+<p align="center">$\color{#7a0f07}{blood}$‎ ‎ $\color{#ad9d78}{thirsty}$ </p>
  
-<p align="center"> $\color{#fcb18d}{꒷꒦︶꒷꒦︶ ๋ ࣭ ⭑꒷꒦}$‎  </p> 
+<p align="center"> $\color{#4d0202}{꒷꒦︶꒷꒦︶ ๋ ࣭ ⭑꒷꒦}$‎  </p> 
 
 
 <p align="center">═══════</p>
@@ -19,7 +19,7 @@
 
 
 <p align="center">
-<img width="936" height="736" alt="Untitled86_20260804110143" src="https://github.com/user-attachments/assets/509d83f7-43c0-490a-8a4d-857ec99b080c" /> </p>
+<img width="512" height="512" alt="1000063235" src="https://github.com/user-attachments/assets/62432d68-006b-4f3c-b1bd-94c63bc7a73e" />
 
 
 
@@ -38,7 +38,7 @@
 <p align="center">$\color{#d0bce3}{I}$ $\color{#d0bce3}{don't}$ $\color{#d0bce3}{talk}$ $\color{#d0bce3}{much}$ </p>
 
 <p align="center">
-  <a href="https://puppzz.lurk.me" style="color:#fff3cc; text-decoration:inherit;">
+  <a href="https://puppzz.lurk.me" style="color:#b5a781; text-decoration:inherit;">
     𑣲⋆Learn more about me! ⸝⸝
   </a>
 </p>
@@ -47,16 +47,15 @@
 
 
 <p align="center">
-<img width="384" height="333" alt="Untitled91_20260804140444" src="https://github.com/user-attachments/assets/65f3f36a-f7fb-419c-aa67-68f8cca1eab8" />
-</p>
+<img width="400" height="69" alt="image_2026-12-21_165704554" src="https://github.com/user-attachments/assets/9498792d-14e3-446c-aca0-d1905b55cbb8" />
+
+
 
 
 
 
 <p align="center">
-<img width="230" height="37" alt="Screenshot 2026-08-15 123144" src="https://github.com/user-attachments/assets/000f84c6-970d-4e48-b07f-d8b16b591c1b" />
-</p>
-
+<img width="230" height="37" alt="Screenshot 2026-08-15 123144" src="https://github.com/user-attachments/assets/db3b31bb-a8d6-4c81-9843-370ceeac5320" />
 <p align="center">‎ AHH TY ‎ ‎ </p>
 
 
