@@ -13,7 +13,7 @@
 
 <p align="center">═══════</p>
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=natterstefan&label=Profile%20Views&color=9680bf&style=flat" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=natterstefan&label=Profile%20Views&color=d6c9a5&style=flat" alt="Profile Views" />
 </p>
 <p align="center">═══════</p>
 
