@@ -1,5 +1,4 @@
 
-<p align="center"> --> DECORATE MY TREE! https://decomytree.link/send-message?tree=VLEHSHEF&l=en
 
 
 <p align="center">
